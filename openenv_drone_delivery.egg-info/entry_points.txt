@@ -1,0 +1,2 @@
+[console_scripts]
+server = drone_delivery.server.app:main
